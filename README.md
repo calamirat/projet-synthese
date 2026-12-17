@@ -66,7 +66,7 @@ Source:Steam
     - Quel est le lien avec le projet? Le jeu contient des épées et de la magie
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : ![high crest typographie](typographie.png)
     - Quel est le lien avec le projet? Typographie avec beaucoup de style et ressemble à un histoire fantastique médieval
-- Ambiance sonore et musique : Calme au hub, tense durant le combat
+- Ambiance sonore et musique : Calme au hub, tense durant le combat (Ex. Harvest Dawn de Oblivion)
 
 ## 4. La maquette
 
@@ -120,9 +120,9 @@ Source:Steam
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| Sous-financé| Top-down view à la place d'être complètement 3D |
+| Financé | Le jeu tel décrit dans la page |
+| Sur-financé | DLCs contenant plus de zone et de classes, Mode multijoueur pour jouer avec vos amis |
 
 - Promotion de la campagne (1 stratégie) : Steam Next Fest, Playstation et Xbox Indies (pourquoi elle rejoint le public cible : permettra au public de wishlist et générer du hype)
 
