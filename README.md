@@ -1,8 +1,6 @@
 # projet-synthese
 # Titre du jeu
 
-Phrase choc : ...
-
 - Type de projet : jeu vidéo
 - Auteur : Sea Eric Chuop
 
@@ -10,7 +8,7 @@ Phrase choc : ...
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Fans de Pathfinder et roguelikes
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Fans de Pathfinder et roguelikes, 14 ans et plus
 
 Ce qui est important pour ce public : Fidelité de Pathfinder et rejouabilité
 
@@ -35,7 +33,7 @@ Ce qui est important pour ce public : Fidelité de Pathfinder et rejouabilité
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Rejouabilité, levelling up, battre les chefs qui leurs ont tué
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Le joueur choisit le niveau de difficulté, en revanche, il recevra plus de XP et de ressources.
 - **Les mécaniques** :
-    - Objectif, condition de victoire, condition de défaite : Objectif variera selon le mission choisi, victoire lorsque le PC accomplit l'objectif demandé, défaite lorsque tout le party se fait tué
+    - Objectif, condition de victoire, condition de défaite : Objectif variera selon le mission choisi, victoire lorsque le PC accomplit l'objectif demandé, défaite lorsque tout le party se fait down
     - Mécanique cœur : nemesis system, Factions
     - Mécanique secondaire : Améliorer la relation avec votre compagnons débloquera leurs class unique, chaque zone est gouverné par un dieu où il y aura ses propres modifiers, elemental conditions, 
 - **La boucle et les phases de jeu** :
