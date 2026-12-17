@@ -53,12 +53,12 @@ Le nemesis system n'a pas été pendant longtemps en raison d'un brevet. Comme l
 
 Insérez l'image ici
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D, les gens seront plus immersé dans le jeu et auront un meilleur expérience visuel
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Médiéval, Fantasy
+    - Quel est le lien avec le projet? Le jeu contient des épées et de la magie
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
     - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Ambiance sonore et musique : Calme au hub, tense durant le combat
 
 ## 4. La maquette
 
@@ -74,40 +74,39 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : document de conception
+- Tâche : direction artistique
+- Tâche : prototype jouable et planification
+- Intervenants : game designers, 3D artists, programmeurs
+- Livrable de fin de phase : design du jeu terminé et style d'art choisi
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : programmation des mécaniques
+- Tâche : création des personnages, environnement et sons
+- Tâche : conception des niveaux
+- Intervenants : level designers, game programmers, sound designers
+- Livrable de fin de phase : Demo, début des tests du jeu
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
-
+- Tâche : tests et correction des bogues
+- Tâche : optimisation et équilibrage
+- Tâche : certification et lancement
+- Intervenants : game testers, game balance designers
+- Livrable de fin de phase : Jeu terminé
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : DLCs
+- Tâche : mises à jour
+- Tâche : gestion de la communauté
+- Intervenants : customer support, game programmers
+- Livrable (ou mesure de succès) : Nouveaux contenus additionnels et bon succès
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Financement (solution : investisseurs, gofundme)
+- Risque 2 : Brevet (expire dans longtemps) (solution : patience et hype)
 
 ## 6. Le plan de financement
 
@@ -117,13 +116,13 @@ Insérez l'image ici
 | 2 | ... |
 | 3 | ... |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Steam Next Fest, Playstation et Xbox Indies (pourquoi elle rejoint le public cible : permettra au public de wishlist et générer du hype)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : mécaniques et rejouabilité
+- Ce qui le distingue de la concurrence : nemesis system et combat pathfinder dans un roguelike
+- Pourquoi il pourrait attirer des contributeurs : unique et frais
 
 ## 8. Sources et crédits
 
