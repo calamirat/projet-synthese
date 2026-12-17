@@ -64,8 +64,8 @@ Source:Steam
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D, les gens seront plus immersé dans le jeu et auront un meilleur expérience visuel, parfait pour un jeu turn-based et stratégique
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Médiéval, Fantasy
     - Quel est le lien avec le projet? Le jeu contient des épées et de la magie
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
-    - Quel est le lien avec le projet? ...
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : ![high crest typographie](typographie.png)
+    - Quel est le lien avec le projet? Typographie avec beaucoup de style et ressemble à un histoire fantastique médieval
 - Ambiance sonore et musique : Calme au hub, tense durant le combat
 
 ## 4. La maquette
