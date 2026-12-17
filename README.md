@@ -76,7 +76,7 @@ Source:Steam
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-![Phases de jeu](Phase-de-jeu)
+![Phases de jeu](Phase-de-jeu.png)
 
 ## 5. Le plan de développement
 
