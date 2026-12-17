@@ -4,40 +4,40 @@
 Phrase choc : ...
 
 - Type de projet : jeu vidéo
-- Auteur : ...
+- Auteur : Sea Eric Chuop
 
 ## 1. L'analyse des besoins
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : ...
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Fans de Pathfinder et roguelikes
 
-Ce qui est important pour ce public : ...
+Ce qui est important pour ce public : Fidelité de Pathfinder et rejouabilité
 
 ### La concurrence
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
-|---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+|Pathfinder: Wrath of the Righteous|création de personnages, histoire engageant|Complexité et difficulté|Les compagnons seront mieux construit et auront plus de personnalité|
+| Hades| Bon narrative, bon visuel et audio | répétitive, exploration limité, grindy vers la fin du jeu | élément de surprise dans chaque run, un plus gros roster de bosses|
+| World of Warcraft | ... | ... | ... |
 
 ## 2. Le concept
 
-- Catégorie et genre : ...
-- Plateforme(s) : ...
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : ...
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : ...
+- Catégorie et genre : Stratégie, Action, Roguelike, Turn-based
+- Plateforme(s) : PC et console
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Le PC (player character) doit faire des missions, soit trouver des ressources ou tuer un boss du faction rival, tout avec le nemesis system.
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : XP, companion quests, 30mins, nouveaux feats et skills, ressources pour améliorer ton équipment ou base
 
 ### Les éléments importants appliqués au projet
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : ...
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : ...
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Rejouabilité, levelling up, battre les chefs qui leurs ont tué
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Le joueur choisit le niveau de difficulté, en revanche, il recevra plus de XP et de ressources.
 - **Les mécaniques** :
-    - Objectif, condition de victoire, condition de défaite : ...
-    - Mécanique cœur : ...
-    - Mécanique secondaire : Améliorer la relation avec votre compagnons débloquera leurs class unique, chaque zone est gouverné par un dieu où il y aura ses propres modifiers, elemental conditions, nemesis system, 
+    - Objectif, condition de victoire, condition de défaite : Objectif variera selon le mission choisi, victoire lorsque le PC accomplit l'objectif demandé, défaite lorsque tout le party se fait tué
+    - Mécanique cœur : nemesis system, Factions
+    - Mécanique secondaire : Améliorer la relation avec votre compagnons débloquera leurs class unique, chaque zone est gouverné par un dieu où il y aura ses propres modifiers, elemental conditions, 
 - **La boucle et les phases de jeu** :
     - Boucle (action → rétroaction → récompense) : ...
     - Phase 1 : ... (transition : ...)
