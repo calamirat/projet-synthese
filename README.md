@@ -72,7 +72,7 @@ Source:Steam
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-Insérez l'image ici
+![Croquis de l'interface](Maquette-UI.png)
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
