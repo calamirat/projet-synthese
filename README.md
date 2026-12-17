@@ -52,7 +52,7 @@ Le nemesis system n'a pas été pendant longtemps en raison d'un brevet. Comme l
 ## 3. La direction artistique (moodboard)
 ![Steam](dao-1.jpg)
 
-![Steam](dao-2)
+![Steam](dao-2.jpg)
 
 ![Steam](dosII-1.jpg)
 
