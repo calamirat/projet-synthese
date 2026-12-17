@@ -50,15 +50,16 @@ Ce qui est important pour ce public : Fidelité de Pathfinder et rejouabilité
 Le nemesis system n'a pas été pendant longtemps en raison d'un brevet. Comme le brevet expirera dans 9 ans, commencer un jeu unique de ce type attirera plein de gens
 
 ## 3. La direction artistique (moodboard)
-![Steam](dao-1.jpg)
-
-![Steam](dao-2.jpg)
-
-![Steam](dosII-1.jpg)
-
-![Gamingbolt](pathfinder-wrath-of-the-righteous-image-4.jpg)
-
-![Steam](pillars-of-eternity-1.jpg)
+![Dragon Age:Origins](dao-1.jpg)
+Source:Steam
+![Dragon Age: Origins](dao-2.jpg)
+Source:Steam
+![Divinity: Original Sin II](dosII-1.jpg)
+Source:Steam
+![Pathfinder: Wrath of the righteous](pathfinder-wrath-of-the-righteous-image-4.jpg)
+Source:Gamingbolt
+![Pillars of Eternity](pillars-of-eternity-1.jpg)
+Source:Steam
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D, les gens seront plus immersé dans le jeu et auront un meilleur expérience visuel, parfait pour un jeu turn-based et stratégique
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Médiéval, Fantasy
