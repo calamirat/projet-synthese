@@ -19,7 +19,7 @@ Ce qui est important pour ce public : Fidelité de Pathfinder et rejouabilité
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |Pathfinder: Wrath of the Righteous|création de personnages, histoire engageant|Complexité et difficulté|Les compagnons seront mieux construit et auront plus de personnalité|
 | Hades| Bon narrative, bon visuel et audio | répétitive, exploration limité, grindy vers la fin du jeu | élément de surprise dans chaque run, un plus gros roster de bosses|
-| World of Warcraft | ... | ... | ... |
+| World of Warcraft | Variété de classes et factions| Beaucoup pour un débutant | Factions amélioré et pas de subscription|
 
 ## 2. Le concept
 
@@ -39,15 +39,15 @@ Ce qui est important pour ce public : Fidelité de Pathfinder et rejouabilité
     - Mécanique cœur : nemesis system, Factions
     - Mécanique secondaire : Améliorer la relation avec votre compagnons débloquera leurs class unique, chaque zone est gouverné par un dieu où il y aura ses propres modifiers, elemental conditions, 
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : ...
-    - Phase 1 : ... (transition : ...)
-    - Phase 2 : ... (transition : ...)
-- **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+    - Boucle (action → rétroaction → récompense) : Mission selection, Encounters, XP, équipments et ressources
+    - Phase 1 : Hub (transition : Mission select screen)
+    - Phase 2 : Encounters (transition : End of run)
+- **L'agentivité** (quels choix significatifs a le joueur ?) : Peut décider la classe qu'il veut, a une influence sur les subclasses des compagnons, le faction qu'il choisit changera le narrative
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Le PC est en guerre avec le faction rival, il souhaite finir la guerre pour bien. Durant ses aventures, les ennemis qu'il a battu ou a été battu par reviendront plus fort.
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Le nemesis system n'a pas été pendant longtemps en raison d'un brevet. Comme le brevet expirera dans 9 ans, commencer un jeu unique de ce type attirera plein de gens
 
 ## 3. La direction artistique (moodboard)
 
