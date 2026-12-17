@@ -86,7 +86,7 @@ Source:Steam
 - Tâche : document de conception
 - Tâche : direction artistique
 - Tâche : prototype jouable et planification
-- Intervenants : game designers, 3D artists, programmeurs
+- Intervenants : game designers, 3D artists, producteur, directeur artistique/ UI, scénariste, architecte technique, prototypeur, responsable logistique, ingénieur du son, responsable des droits et licences.
 - Livrable de fin de phase : design du jeu terminé et style d'art choisi
 
 ### Production
@@ -94,7 +94,7 @@ Source:Steam
 - Tâche : programmation des mécaniques
 - Tâche : création des personnages, environnement et sons
 - Tâche : conception des niveaux
-- Intervenants : level designers, game programmers, sound designers
+- Intervenants : level designers, game programmers, sound designers, chefs de département, réalisateur, développeurs, animateurs, ingénieur du son, techniciens, intégrateur UI
 - Livrable de fin de phase : Demo, début des tests du jeu
 
 ### Postproduction
@@ -102,7 +102,7 @@ Source:Steam
 - Tâche : tests et correction des bogues
 - Tâche : optimisation et équilibrage
 - Tâche : certification et lancement
-- Intervenants : game testers, game balance designers
+- Intervenants : game balance designers, artiste effets spéciaux, coloriste, mixeur audio, testeurs QA, responsable diffusion et marketing
 - Livrable de fin de phase : Jeu terminé
 ### Opération
 
