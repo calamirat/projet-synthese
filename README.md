@@ -15,8 +15,11 @@ Ce qui est important pour ce public : Fidelité de Pathfinder et rejouabilité
 ### La concurrence
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
+
 |Pathfinder: Wrath of the Righteous|création de personnages, histoire engageant|Complexité et difficulté|Les compagnons seront mieux construit et auront plus de personnalité|
+
 | Hades| Bon narrative, bon visuel et audio | répétitive, exploration limité, grindy vers la fin du jeu | élément de surprise dans chaque run, un plus gros roster de bosses|
+
 | World of Warcraft | Variété de classes et factions| Beaucoup pour un débutant | Factions amélioré et pas de subscription|
 
 ## 2. Le concept
